@@ -1,6 +1,6 @@
 # maxximdev
 
-Разработчик крипто-продуктов. Делаю целиком: торговые боты, радары, расширения для терминалов, ИИ-агенты, контракты, сбор и анализ данных. Solana и EVM.
+Разработчик крипто-продуктов. Делаю целиком: торговые боты, снайперы, копитрейдинг, радары, расширения для терминалов, ИИ-агенты, контракты, сбор и анализ данных. Solana и EVM.
 
 [Telegram: @maxiimdev](https://t.me/maxiimdev)
 
@@ -21,6 +21,7 @@
 |---|---|---|
 | [solana-trading-extensions](https://github.com/maxiimdev/solana-trading-extensions) | LORE и ещё пять Chrome-расширений для трейдера | Разбор монеты примерно за 3 секунды |
 | [narrative-radar](https://github.com/maxiimdev/narrative-radar) | Скилл для Claude Code: собирает отчёт о темах рынка | 41–51 тысяча запусков в сутки в записи, примеры отчётов внутри |
+| [solana-sniper](https://github.com/maxiimdev/solana-sniper) | Снайпер: видит, что дев создаёт монету, и сразу покупает | Покупка в том же или следующем слоте, 69–81 мс до отправки |
 | [pump-launcher](https://github.com/maxiimdev/pump-launcher) | Лаунчер для pump.fun с автопродажей по цели | Шреды быстрее потока confirmed на 855 мс |
 | [elysfolio-engine](https://github.com/maxiimdev/elysfolio-engine) | Кросс-чейн движок и контракты: комиссии, мост, покупка, раздача | Полный рейс без ручной работы |
 | [solana-copytrader](https://github.com/maxiimdev/solana-copytrader) | Ядро копитрейдера: повтор сделок лидера и частичные продажи | 123 мс от сигнала до отправки в живой пробе |

@@ -33,11 +33,8 @@
 - **Бот на Robinhood Chain:** покупает и продаёт по модели в EVM-сети.
 - **memki:** оценка умных кошельков, API, веб-панель и Telegram-бот.
 
-Могу показать на созвоне.
-
 ## Стек
 
 **Языки:** TypeScript, Python, JavaScript, Rust, Solidity  
 **Блокчейн:** Yellowstone gRPC, ShredStream, Helius, Jito, web3.js, viem, Foundry  
-**Данные и модели:** LightGBM, PyTorch, DuckDB, Polars, SQLite, Postgres  
-**Интерфейсы:** Next.js, Vue, Three.js, Chrome MV3
+**Данные:** DuckDB, Polars, SQLite, Postgres
